@@ -72,7 +72,7 @@ nav a.on{color:var(--ink);border-color:var(--pink)}
 nav a.wa{color:var(--wa)}
 </style>
 <nav aria-label="Secciones"><div class="wrap" id="nav">
- <a href="#helados">Helados</a><a href="#promos">Promos</a><a href="#batidos">Batidos y licuados</a><a href="#bebidas">Bebidas</a><a href="#jugos">Jugos y lácteos</a><a href="#golosinas">Golosinas</a><a href="#whatsapp" class="wa">WhatsApp</a>
+ <a href="#helados">Helados</a><a href="#promos">Promos</a><a href="#batidos">Batidos y licuados</a><a href="#cafe">Café y mate</a><a href="#bebidas">Bebidas</a><a href="#jugos">Jugos y lácteos</a><a href="#golosinas">Golosinas</a><a href="#whatsapp" class="wa">WhatsApp</a>
 </div></nav>
 
 <style>
@@ -136,6 +136,11 @@ section{padding-block:clamp(40px,7vw,72px) 0}
  <div class="rows" id="bat"></div>
 </div></section>
 
+<section id="cafe"><div class="wrap">
+ <div class="hd"><div><h2>Café y mate</h2><p>Para acompañar la tarde.</p></div></div>
+ <div class="rows" id="caf"></div>
+</div></section>
+
 <section id="bebidas"><div class="wrap">
  <div class="hd"><div><h2>Bebidas frías</h2><p>Latas y botellas bien frías.</p></div></div>
  <div class="rows" id="beb"></div>
@@ -149,7 +154,7 @@ section{padding-block:clamp(40px,7vw,72px) 0}
 <section id="golosinas"><div class="wrap">
  <div class="hd"><div><h2>Golosinas</h2><p>Para darse un gusto.</p></div></div>
  <div class="rows" id="gol"></div>
- <p style="color:var(--soft);margin:20px 0 0">También tenemos café, agua caliente para mate, agua mineral, Suerox y palitos de agua. Consultá precios en el mostrador.</p>
+ <p style="color:var(--soft);margin:20px 0 0">También tenemos agua mineral, Suerox y palitos de agua. Consultá precios en el mostrador.</p>
 </div></section>
 
 <style>
@@ -197,6 +202,7 @@ $('#pro').innerHTML=[
  ['4 gomitas',2200,'Sueltas $600 c/u'],['5 moneditas de chocolate',500,'De chocolate'],['5 mielcitas',1000,'De miel']
 ].map(([n,p,s])=>`<div class="pr"><h3>${n}</h3><div class="big">${f(p)}</div><small>${s}</small></div>`).join('');
 $('#bat').innerHTML=[['Batido',8500,'Con helado artesanal','2 × $15.000'],['Licuado',6500,'Con fruta','2 × $12.000']].map(row).join('');
+$('#caf').innerHTML=[['Café',3000],['Agua caliente para mate',1000]].map(row).join('');
 $('#beb').innerHTML=[
  ['Gaseosa en lata',2500,'Coca-Cola, Pepsi Black, Sprite, 7Up, Mirinda o Fanta'],
  ['Fanta edición Scream',2800,'Lata edición especial'],['Pepsi botella',2800],['Gancia lata',3800]
